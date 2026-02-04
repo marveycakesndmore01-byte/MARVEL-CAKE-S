@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvey Cakes & More</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        /* Reset some default styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #FFF5E6;
+            color: #4B3A2B;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background-color: #FFB6C1;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #4B3A2B;
+        }
+
+        nav a {
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .social-icons a {
+            margin-left: 15px;
+            font-size: 1.2rem;
+            color: #4B3A2B;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background-image: url('https://via.placeholder.com/1200x500?text=Delicious+Cakes');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .menu h2, .gallery h2, .order h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .menu-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #fff;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .gallery-grid img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .order .steps {
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .steps p {
+            margin-bottom: 15px;
+        }
+
+        .order button {
+            display: inline-block;
+            background-color: #8B5E3C;
+            color: #fff;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .order button:hover {
+            background-color: #6E4730;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #FFB6C1;
+        }
+
+        footer .social-icons a {
+            margin: 0 10px;
+        }
+
+        footer p {
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .menu-cards, .gallery-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            nav {
+                margin-top: 10px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Marvey Cakes & More</h1>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#order">Order</a>
+        </nav>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/marveycakes" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@marveycakes_ndmore" target="_blank">TikTok</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Delicious Cakes & Treats Made Just for You</h2>
+        <p>From weddings to birthdays, we bake it fresh with love.</p>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-cards">
+            <!-- Cakes -->
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150?text=Cakes" alt="Cakes">
+                <h3>Cakes</h3>
+                <p>Wedding Cakes, Birthday Cakes, Anniversary Cakes, Custom Celebration Cakes</p>
+            </div>
+            <!-- Treats -->
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150?text=Treats" alt="Treats & Desserts">
+                <h3>Treats & Desserts</h3>
+                <p>Cupcakes, Cookies, Doughnuts, Pastries</p>
+            </div>
+            <!-- Savoury -->
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150?text=Savoury+Delights" alt="Savoury Delights">
+                <h3>Savoury Delights</h3>
+                <p>Shawarma, Small Chops, Chin Chin, & more</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <h2>Our Creations</h2>
+        <div class="gallery-grid">
+            <img src="https://via.placeholder.com/300x200?text=Cake+1" alt="Cake 1">
+            <img src="https://via.placeholder.com/300x200?text=Cake+2" alt="Cake 2">
+            <img src="https://via.placeholder.com/300x200?text=Cupcakes" alt="Cupcakes">
+            <img src="https://via.placeholder.com/300x200?text=Pastries" alt="Pastries">
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order" id="order">
+        <h2>How to Place an Order</h2>
+        <div class="steps">
+            <p>1. Choose your cake or treats</p>
+            <p>2. Send us your details & inspiration</p>
+            <p>3. We bake it fresh just for you</p>
+        </div>
+        <div style="text-align: center;">
+            <a href="https://wa.me/2349159861442" target="_blank">
+                <button>Order on WhatsApp</button>
+            </a>
+        </div>
+        <p style="text-align: center; margin-top: 20px;">Or email us at <a href="mailto:marveycakesndmore@gmail.com">marveycakesndmore@gmail.com</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/marveycakes" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@marveycakes_ndmore" target="_blank">TikTok</a>
+        </div>
+        <p>© 2026 Marvey Cakes & More. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
